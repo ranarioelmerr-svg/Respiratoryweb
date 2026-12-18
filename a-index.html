@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Favorite Place - Japan</title>
+<link rel="stylesheet" href="a-style.css">
+</head>
+<body>
+
+<!-- header -->
+<header class="header" id="top">
+  <div class="logo">&#127884; JAPAN</div>
+  <div class="site-title">My Favorite Place: Japan</div>
+  <div class="subtitle">Temples, castles, and cherry blossoms</div>
+</header>
+
+<!-- nav menu -->
+<nav class="navbar">
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<!-- home -->
+<section class="content" id="home">
+  <h2>Home</h2>
+  <p>Japan is an island country in East Asia known for its temples, castles, beautiful nature, and cherry blossom season.</p>
+  <img class="featured" src="images/a-featured.jpg" alt="Mount Fuji with a pagoda and cherry blossoms">
+  <p><b>Welcome!</b> Thanks for visiting my website. Hope you enjoy reading about Japan, my favorite place.</p>
+</section>
+
+<!-- about -->
+<section class="content" id="about">
+  <h2>About</h2>
+  <p><b>Location:</b> Japan is in East Asia, east of the Asian mainland, and is made up of many islands. Its famous places include Kyoto, Tokyo, Hiroshima, and Himeji, and Mount Fuji is one of its best-known landmarks.</p>
+  <p><b>History:</b> Japan has a long history and many old buildings are still standing today. Himeji Castle comes from the age of castles, while temples like Kinkaku-ji, Senso-ji, and the Itsukushima Shrine are still visited by many people every year.</p>
+  <p><b>Why I like it:</b> I like how Japan mixes old traditions with beautiful nature. I love the cherry blossoms in spring, the red gates and pagodas, and the peaceful gardens. It's a place I really want to visit someday.</p>
+</section>
+
+<!-- gallery -->
+<section class="content" id="gallery">
+  <h2>Gallery</h2>
+  <div class="gallery">
+    <div class="gallery-item"><img src="images/a-kinkakuji.jpg" alt="Kinkaku-ji (Golden Pavilion)"><div class="caption">Kinkaku-ji (Golden Pavilion)</div></div>
+    <div class="gallery-item"><img src="images/a-itsukushima.jpg" alt="Itsukushima Shrine"><div class="caption">Itsukushima Shrine</div></div>
+    <div class="gallery-item"><img src="images/a-himeji.jpg" alt="Himeji Castle"><div class="caption">Himeji Castle</div></div>
+    <div class="gallery-item"><img src="images/a-sensoji.jpg" alt="Senso-ji Temple"><div class="caption">Senso-ji Temple</div></div>
+    <div class="gallery-item"><img src="images/a-sakura.jpg" alt="Cherry Blossom Park"><div class="caption">Cherry Blossom Park</div></div>
+    <div class="gallery-item"><img src="images/a-fuji.jpg" alt="Mount Fuji"><div class="caption">Mount Fuji</div></div>
+  </div>
+</section>
+
+<!-- contact -->
+<section class="content" id="contact">
+  <h2>Contact</h2>
+  <div class="form-box">
+    <form>
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" placeholder="Your name">
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="you@example.com">
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="5" placeholder="Type your message here"></textarea>
+
+      <button type="submit" class="btn submit">Submit</button>
+      <button type="reset" class="btn reset">Reset</button>
+    </form>
+  </div>
+</section>
+
+<!-- footer -->
+<footer class="footer">
+  <div>Arsenio, John Paul L.</div>
+  <div>BSCS / 1CS-B</div>
+  <div>&copy; <span id="year">2026</span> Arsenio, John Paul L. All rights reserved.</div>
+</footer>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
